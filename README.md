@@ -47,5 +47,3 @@ Soy estudiante de último ciclo de la carrera de **Computación e Informática**
 <a href="mailto:s.azucenac@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 </p>
 
----
-> *"La calidad nunca es un accidente; siempre es el resultado de un esfuerzo de la inteligencia."*
